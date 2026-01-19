@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Spark — Dashboard</title>
+
+    <!-- Fonts & Icons -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style/bootstrap.min.css">
+    <link rel="stylesheet" href="./style/sparkdashboard.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <div class="account">
+          <span><img src="./images/logo.png" alt="spark image" class="w-100"></span>
+          <div>
+            <h3 data-i18n="welcome_message">مرحباً، أحمد</h3>
+            <div class="brand-subtitle" data-i18n="innovator_role">مبتكر</div>
+          </div>
+        </div>
+        
+        <!-- Language Switch -->
+        <div class="lang-switch">
+          <label>
+            <input type="checkbox" id="languageToggle">
+            <span data-i18n="english">English</span> / <span data-i18n="arabic">العربية</span>
+          </label>
+        </div>
+        
+        <hr>
+        <h3 data-i18n="project_stages">مراحل المشروع</h3>
+        <div class="filter-group">
+          <button data-stage="all" data-i18n="overview">نظرة عامة</button>
+          <button data-stage="submitted" data-i18n="idea_submitted">✅ تم تقديم الفكرة</button>
+          <button data-stage="evaluation" data-i18n="evaluation_stage">🕒 التقييم (3 أيام)</button>
+          <button data-stage="development" data-i18n="development_stage">📚 التطوير والدورات</button>
+          <button data-stage="matching" data-i18n="matching_stage">🤝 الربط بالمستثمرين</button>
+        </div>
+
+        <h3 class="categories-title" data-i18n="categories">التصنيفات</h3>
+        <div class="filter-group">
+          <button data-cat="all" data-i18n="all">الكل</button>
+          <button data-cat="tech" data-i18n="technology">التكنولوجيا</button>
+          <button data-cat="edu" data-i18n="education">التعليم</button>
+          <button data-cat="health" data-i18n="health">الصحة</button>
+        </div>
+
+        <div class="contact-info">
+          <h3 data-i18n="support">الدعم</h3>
+          <div class="contact-email">sparkteam360@gmail.com</div>
+          <div class="contact-phone">+20 01282046239</div>
+        </div>
+
+        <div class="cta" id="newProjectBtn" data-i18n="submit_new_idea">تقديم فكرة جديدة</div>
+      </aside>
+
+      <!-- Main -->
+      <main class="main">
+        <!-- مشاريعي -->
+        <section class="card">
+          <h3 data-i18n="my_projects">مشاريعي</h3>
+          <div class="table-wrapper">
+            <table class="table" id="myProjectsTable">
+              <thead>
+                <tr>
+                  <th data-i18n="project_name">اسم المشروع</th>
+                  <th data-i18n="category">التصنيف</th>
+                  <th data-i18n="submission_date">تاريخ التقديم</th>
+                  <th data-i18n="current_stage">المرحلة الحالية</th>
+                  <th data-i18n="status">الحالة</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-i18n="smart_learning_platform">منصة تعليمية ذكية</td>
+                  <td data-i18n="education">التعليم</td>
+                  <td>2024-03-15</td>
+                  <td data-i18n="evaluation">التقييم</td>
+                  <td><span class="row-badge status-pending" data-i18n="under_review">قيد المراجعة</span></td>
+                </tr>
+                <tr>
+                  <td data-i18n="health_app">تطبيق صحة رقمي</td>
+                  <td data-i18n="health">الصحة</td>
+                  <td>2024-03-10</td>
+                  <td data-i18n="development">التطوير</td>
+                  <td><span class="row-badge status-active" data-i18n="active">نشط</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- مراحل المشروع -->
+        <section class="card">
+          <h3 data-i18n="current_project_stages">مراحل المشروع الحالي</h3>
+          <div class="project-timeline">
+            <div class="timeline-stage active">
+              <div class="stage-icon">1</div>
+              <div class="stage-details">
+                <h4 data-i18n="idea_submission">تقديم الفكرة</h4>
+                <p data-i18n="idea_submission_desc">تم تقديم فكرتك بنجاح وجاري مراجعتها.</p>
+              </div>
+            </div>
+            <div class="timeline-stage">
+              <div class="stage-icon">2</div>
+              <div class="stage-details">
+                <h4 data-i18n="evaluation">التقييم (3 أيام)</h4>
+                <p data-i18n="evaluation_desc">سيتم تقييم فكرتك باستخدام الذكاء الاصطناعي والفريق المتخصص.</p>
+              </div>
+            </div>
+            <div class="timeline-stage">
+              <div class="stage-icon">3</div>
+              <div class="stage-details">
+                <h4 data-i18n="development">التطوير والدورات</h4>
+                <p data-i18n="development_desc">ستحصل على دورات تسويقية ودراسة جدوى مخصصة.</p>
+              </div>
+            </div>
+            <div class="timeline-stage">
+              <div class="stage-icon">4</div>
+              <div class="stage-details">
+                <h4 data-i18n="investor_matching">الربط بالمستثمرين</h4>
+                <p data-i18n="investor_matching_desc">سيتم توصيلك بمستثمرين مناسبين لمشروعك.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- الإجراءات السريعة -->
+        <section class="card">
+          <h3 data-i18n="quick_actions">الإجراءات السريعة</h3>
+          <div class="quick-actions">
+            <button class="btn btn-primary" data-i18n="submit_new_idea">تقديم فكرة جديدة</button>
+            <button class="btn btn-outline" data-i18n="browse_courses">استعراض الدورات</button>
+            <button class="btn btn-outline" data-i18n="contact_support">التواصل مع الدعم</button>
+          </div>
+        </section>
+
+        <div class="footer" data-i18n="footer_text">© Spark — حيث تلتقي الأفكار بالمستثمرين</div>
+      </main>
+    </div>
+    <script src="./script/sparkdashboard.js"></script>
+    <script src="./script/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

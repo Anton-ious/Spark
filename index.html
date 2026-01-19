@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spark</title>
+  <link rel="icon" href="./images/logo.png">
+  <link rel="stylesheet" href="./style/bootstrap.min.css">
+  <link rel="stylesheet" href="./style/home.css">
+</head>
+
+<body>
+  <!-- navbar -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container-fluid justify-content-center">
+      <a class="navbar-brand" href="./index.html">
+        <div class="d-flex justify-content-lg-start justify-content-center align-items-center" id="navbar-brand">
+          <img src="./images/logo.png" alt="logo" class="img-fluid">
+          <h3>Spark</h3>
+        </div>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+        <div class="navbar-nav ms-auto align-items-center">
+          <a class="nav-link active navHome" href="./index.html">Home</a>
+          <a class="nav-link navAbout" href="./about.html">About spark</a>
+          <a class="nav-link navSend" href="./sendproject.html">Send projects</a>
+          <a class="nav-link navContact" href="./contact.html">Contact</a>
+
+          <div class="dropdown ms-3">
+            <button class="btn btn-outline-secondary dropdown-toggle" id="langSwitcher" data-bs-toggle="dropdown">
+              🌐 English
+            </button>
+            <ul class="dropdown-menu dropdown-menu-end">
+              <li><a class="dropdown-item lang-option" data-lang="en">English</a></li>
+              <li><a class="dropdown-item lang-option" data-lang="ar">العربية</a></li>
+            </ul>
+          </div>
+
+          <div class="ms-3">
+            <button id="dashboard_btn" onclick="window.open('dashboard.html','_blank')">Projects</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+
+  <!-- main -->
+  <main>
+    <div class="hero container-fluid">
+      <div class="row">
+
+        <div class="col-3">
+          <span class="animation ani-1"></span>
+          <span class="animation ani-3"></span>
+          <span class="animation ani-4"></span>
+          <span class="animation ani-7"></span>
+        </div>
+
+        <div class="col-6">
+          <h1>Welcome <span>innovators</span></h1>
+          <p>From people who have projects ,by <strong>Spark</strong> to, People who need projects</p>
+          <div class="d-lg-flex d-grid justify-content-center">
+            <button id="learn" class="learn">Learn more</button>
+            <button id="send-project" class="send-project">Start your journey</button>
+          </div>
+        </div>
+
+        <div class="col-3">
+          <span class="animation ani-2"></span>
+          <span class="animation ani-5"></span>
+          <span class="animation ani-6"></span>
+          <span class="animation ani-8"></span>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- motto1 -->
+
+  <div class="d-grid justify-content-center align-content-center pt-5 pb-4 mt-4 text-center">
+    <h2 class="display-5 fw-bolder">Our Motto says</h2>
+    <p><code>Note</code>: you must collect all texts marked with yellow to be positive point/wisdom</p>
+    <hr class="hr2">
+  </div>
+
+  <!-- section1 -->
+
+  <div id="main1">
+    <div class="container-fluid">
+      <div class="row p-5 mt-3">
+        <div class="col-lg-4 col-12 d-grid justify-content-center align-items-center mb-lg-0 mb-4 pb-lg-0 pb-4"
+          id="part1">
+          <div class="text-center">
+            <h2>Spark innovators: </h2>
+            <span class="fw-bolder lead">
+              <mark>Hard work</mark>
+            </span>
+          </div>
+        </div>
+        <div class="col-lg-4 col-12 d-flex justify-content-center align-items-center" id="part2">
+          <img src="./images/logo.png" alt="logo" class="img-fluid rounded-bottom-pill" id="img1">
+        </div>
+        <div class="col-lg-4 col-12 d-grid justify-content-center align-items-center mt-lg-0 mt-4 " id="part3">
+          <div class="text-center">
+            <h2>Spark innovators:</h2>
+            <span class="fw-bolder lead">
+              <mark>Requires diligence</mark>
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!--sectio-1 who are we -->
+  <section class="section-1">
+
+
+    <video controls loop>
+      <source src="./videos/spark.mp4" type="video/mp4">
+      Your browser does not support the video.
+    </video>
+  </section>
+
+  <!-- section-2 -->
+  <section class="section-2">
+    <h2>How we help you</h2>
+
+    <div class="present">
+      <div class="row">
+
+        <div class="col-lg-4 mt-1">
+          <div class="p_1">
+            <h5>Ubload the project</h5>
+            <hr>
+            <img src="./images/ubload.png" alt="">
+            <p>Share your ideas, files, and studies with us. We're here to make your voice heard.</p>
+          </div>
+        </div>
+
+        <div class="col-lg-4 mt-1">
+          <div class="p_2">
+            <h5>Support and guidance</h5>
+            <hr>
+            <img src="./images/support.png" alt="">
+            <p>Our team will contact you to provide the necessary expertise and guide you step by step towards achieving
+              your goals.</p>
+          </div>
+        </div>
+
+        <div class="col-lg-4 mt-lg-0 mt-2">
+          <div class="p_3">
+            <h5>Resources and tools</h5>
+            <hr>
+            <img src="./images/tools.png" alt="">
+            <p>We provide you with everything you need from worksheets, guides, and educational resources to simplify
+              your journey.</p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- motto2 -->
+
+  <div class="d-grid justify-content-center align-content-center pt-5 pb-4 mt-4 text-center">
+    <h2 class="display-5 fw-bolder">Our Motto says</h2>
+    <p><code>Note</code>: you must collect all texts marked with yellow to be positive point/wisdom</p>
+    <hr class="hr2">
+  </div>
+
+  <!-- section1 -->
+
+  <div id="main1" class="main2">
+    <div class="container-fluid">
+      <div class="row p-5 mt-3">
+        <div class="col-lg-4 col-12 d-grid justify-content-center align-items-center mb-lg-0 mb-4 pb-lg-0 pb-4"
+          id="part1">
+          <div class="text-center">
+            <h2>Spark innovators: </h2>
+            <span class="fw-bolder lead">
+              <mark>Our journey with <br> your ideas</mark>
+            </span>
+          </div>
+        </div>
+        <div class="col-lg-4 col-12 d-flex justify-content-center align-items-center" id="part2">
+          <img src="./images/logo.png" alt="logo" class="img-fluid rounded-bottom-pill" id="img1">
+        </div>
+        <div class="col-lg-4 col-12 d-grid justify-content-center align-items-center mt-lg-0 mt-4 " id="part3">
+          <div class="text-center">
+            <h2>Spark innovators:</h2>
+            <span class="fw-bolder lead">
+              <mark>Leads to your innovation</mark>
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- section-3 gallery -->
+
+  <div class="container-fluid how">
+    <div class="row mt-5 bg-light bg-opacity-25 px-1">
+      <div class="col-lg-6 p-4">
+        <div class="d-grid justify-content-center align-content-center">
+          <h2 class="fw-bold text-center">How it works</h2>
+          <hr class="hr2">
+        </div>
+        <div class="my-5">
+          <p class="d-grid justify-content-center" id="app-p">
+            To start marketing your product and newsletter, you must prepare everything related to the product
+            (description, images, files, videos) to explain the product and how it works. Then, you need to upload the
+            information to the site to communicate it to us. After that, we will contact you if the information is clear
+            and actionable.
+            <br>
+            <span class="fw-bold mt-2">Steps:</span>
+          <ol>
+            <li>Prepare your product information.</li>
+            <li>Upload the information to the site.</li>
+            <li>Wait for our response.</li>
+            <li>We will contact you if everything is clear.</li>
+          </ol>
+          <br>
+          <p class="note">
+            <span class="fw-bold">Note:</span> If you have any questions, you can contact us through the contact page or
+            through our <a href="">Discord community</a>.
+          </p>
+          <br>
+          </p>
+          <button class="btn fw-bolder mt-3" id="app-btn">
+            <span>
+              Start know
+            </span>
+            <div class="app-animation">
+              <img src="./images/logo.png" alt="" class="rounded-circle app-animte" id="app-animte1">
+              <img src="./images/logo.png" alt="" class="rounded-circle app-animte" id="app-animte2">
+              <img src="./images/logo.png" alt="" class="rounded-circle app-animte" id="app-animte4">
+              <img src="./images/logo.png" alt="" class="rounded-circle app-animte" id="app-animte3">
+            </div>
+          </button>
+        </div>
+      </div>
+      <div class="col-lg-6 d-flex justify-content-center align-items-center" id="contain-app-gallery">
+        <div class="d-flex justify-content-center align-items-center" id="app-gallery">
+          <img src="./images/contact.jpeg" class="img-fluid img-a-4" id="image-app" alt="study_profissionally">
+          <img src="./images/third-f.jpeg" class="img-fluid img-a-5" id="image-app" alt="study_profissionally">
+          <img src="./images/second-f.jpeg" class="img-fluid img-a-3" id="image-app" alt="study_profissionally">
+          <img src="./images/first-f.jpeg" class="img-fluid img-a-2" id="image-app" alt="study_profissionally">
+          <img src="./images/home.jpeg" class="img-fluid img-a-1" id="image-app" alt="study_profissionally">
+
+          <!-- animation-gallery -->
+          <img src="./images/logo.png" class="img-fluid animte-gallery" id="animate-app-1" alt="study_profissionally">
+          <img src="./images/logo.png" class="img-fluid animte-gallery" id="animate-app-2" alt="study_profissionally">
+          <img src="./images/logo.png" class="img-fluid animte-gallery" id="animate-app-3" alt="study_profissionally">
+          <img src="./images/logo.png" class="img-fluid animte-gallery" id="animate-app-4" alt="study_profissionally">
+          <img src="./images/logo.png" class="img-fluid animte-gallery" id="animate-app-5" alt="study_profissionally">
+          <img src="./images/logo.png" class="img-fluid animte-gallery" id="animate-app-6" alt="study_profissionally">
+          <img src="./images/logo.png" class="img-fluid animte-gallery" id="animate-app-7" alt="study_profissionally">
+
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- section-4 -->
+  <section class="section-4">
+    <h3>Are you ready to start your journey?</h3>
+    <button id="upload-project">Ubload your project now</button>
+
+    <!-- animation -->
+    <img src="./images/logo.png" alt="logo" class="a-1">
+    <img src="./images/logo.png" alt="logo" class="a-2">
+    <img src="./images/logo.png" alt="logo" class="a-3">
+    <img src="./images/logo.png" alt="logo" class="a-4">
+  </section>
+
+  <!-- footer -->
+  <footer>
+
+    <div class="row">
+      <div class="col-lg-4 col-md-6 d-grid justify-content-lg-start justify-content-center align-items-center">
+        <h3 class="sources">Important resources :</h3>
+        <div class="d-grid resources">
+          <a id="navHome" href="./index.html">Home</a>
+          <a id="navAbout" href="./about.html">About spark</a>
+          <a id="navSend" href="./sendproject.html">Send projects</a>
+          <a id="navContact" href="./contact.html">Contact</a>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6 d-grid justify-content-center mt-3">
+        <h3 class="service">Our services :</h3>
+        <div class="services-footer">
+          <span>Project development</span>
+          <span>|</span>
+          <span>Technical consulting</span>
+          <br>
+          <span>Feasibility studies</span>
+          <span>|</span>
+          <span>Project management</span>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-12 d-grid justify-content-center mt-3 mb-2">
+        <h3 class="contact">Contact us :</h3>
+        <div class="d-flex  align-items-end mx-3">
+          <span class="e_s">Email-support</span>
+          <span class="mx-1">|</span>
+          <a href="mailto:sparkteam360@gmail.com" class="text-decoration-none">sparkteam360@gmail.com</a>
+        </div>
+        <div class="d-flex  align-items-end mx-3 mt-3">
+          <span class="p_s">Phone-support</span>
+          <span class="mx-1">|</span>
+          <span>+20 01282046239</span>
+        </div>
+        <div class="d-flex align-items-end mx-3">
+          <span class="d_c">Discord community</span>
+          <span class="mx-1">|</span>
+          <a href="https://discord.gg/e7EZtnt4MX" class="text-decoration-none">Join</a>
+        </div>
+      </div>
+    </div>
+
+    <p class="text-center mt-5 copy">Copy Right © 2025 by Spark. ALL rights reserved | 2025</p>
+
+  </footer>
+
+
+  <script src="./script/bootstrap.bundle.min.js"></script>
+  <script src="./script/home.js"></script>
+  <!-- <script src="./script/main_lang.js"></script> -->
+</body>
+
+</html>

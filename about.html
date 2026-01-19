@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spark</title>
+  <link rel="icon" href="./images/logo.png">
+  <link rel="stylesheet" href="./style/bootstrap.min.css">
+  <link rel="stylesheet" href="./style/all.min.css">
+  <link rel="stylesheet" href="./style/home.css">
+  <link rel="stylesheet" href="./style/about.css">
+</head>
+
+<body>
+  <!-- navbar -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container-fluid justify-content-center">
+      <a class="navbar-brand" href="./index.html">
+        <div class="d-flex justify-content-lg-start justify-content-center align-items-center" id="navbar-brand">
+          <img src="./images/logo.png" alt="logo" class="img-fluid" />
+          <h3 data-translate="brand">Spark</h3>
+        </div>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+        <div class="navbar-nav ms-auto align-items-center">
+          <a class="nav-link navHome" href="./index.html" data-translate="home">Home</a>
+          <a class="nav-link active navAbout" href="./about.html" data-translate="about">About Spark</a>
+          <a class="nav-link navSend" href="./sendproject.html" data-translate="send">Send Projects</a>
+          <a class="nav-link navContact" href="./contact.html" data-translate="contact">Contact</a>
+
+          <div class="dropdown ms-3">
+            <button class="btn btn-outline-secondary dropdown-toggle" id="langSwitcher" data-bs-toggle="dropdown">
+              🌐 English
+            </button>
+            <ul class="dropdown-menu dropdown-menu-end">
+              <li><a class="dropdown-item lang-option" data-lang="en">English</a></li>
+              <li><a class="dropdown-item lang-option" data-lang="ar">العربية</a></li>
+            </ul>
+          </div>
+
+          <div class="ms-3">
+            <button id="dashboard_btn" onclick="window.open('dashboard.html','_blank')" data-translate="projects">
+              Projects
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+
+  <!-- main -->
+  <main>
+      <div class="hero container-fluid">
+        <div class="row">
+          <div class="col-*">
+            <h1 data-translate="aboutTitle">About <span>Spark</span></h1>
+            <p data-translate="aboutText">
+              We believe in the power of creativity to change the world.
+              <strong>Spark</strong> is a platform dedicated to supporting
+              creators and turning their ideas into reality.
+            </p>
+          </div>
+        </div>
+      </div>
+    </main>
+
+  <!-- section-2 -->
+  <section class="section-2 mt-5 pt-5">
+    <h2 data-translate="visionMission">Our vision and mission</h2>
+    <div class="vission">
+      <div class="row">
+
+        <div class="col-lg-6 mt-1">
+          <div class="v_1">
+            <h3 data-translate="ourVision">Our vission</h3>
+            <hr>
+            <p data-translate="visionText">Building a thriving community of creatives who can make a positive and sustainable impact on the world
+              through their innovative projects.</p>
+          </div>
+        </div>
+        <div class="col-lg-6 mt-1">
+          <div class="v_2">
+            <h3 data-translate="ourMission">Our mission</h3>
+            <hr>
+            <p data-translate="missionText">Providing creatives with the tools, knowledge, and support they need to transform their ideas into
+              successful projects, while ensuring they receive the right guidance and resources every step of the way.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- part-2 -->
+    <h2 class="mt-5" data-translate="ourValues">Our values</h2>
+    <div class="present">
+      <div class="row">
+        <div class="col-lg-4 mt-1">
+          <div class="p_1">
+            <h5 data-translate="creativity">Creativity</h5>
+            <hr>
+            <img src="./images/lightbulb-solid-full.svg" alt="img">
+            <p data-translate="creativityText">Encouraging new and innovative ideas that make a real difference in the world.</p>
+          </div>
+        </div>
+        <div class="col-lg-4 mt-1">
+          <div class="p_2">
+            <h5 data-translate="quality">Quality</h5>
+            <hr>
+            <img src="./images/medal-solid-full.svg" alt="img">
+            <p data-translate="qualityText">Committed to providing the best services and support to ensure the success of our clients' projects.</p>
+          </div>
+        </div>
+        <div class="col-lg-4 mt-1">
+          <div class="p_2">
+            <h5  data-translate="partnership">Partnership</h5>
+            <hr>
+            <img src="./images/handshake-solid-full.svg" alt="img">
+            <p class="mt-3" data-translate="partnershipText">Building strong and fruitful relationships with creatives to achieve mutual success.</p>
+          </div>
+        </div>
+        <div class="col-lg-4 mt-5">
+          <div class="p_2">
+            <h5 data-translate="transparency">Transparency</h5>
+            <hr>
+            <img src="./images/check-solid-full.svg" alt="img">
+            <p class="mt-4" data-translate="transparencyText">Clear and honest communication at all stages of working with our clients.</p>
+          </div>
+        </div>
+        <div class="col-lg-4 mt-5">
+          <div class="p_2">
+            <h5 data-translate="impact">Impact</h5>
+            <hr>
+            <img src="./images/face-smile-beam-solid-full.svg" alt="img">
+            <p class="mt-4" data-translate="impactText">Striving to make a positive and sustainable impact in the community through projects.</p>
+          </div>
+        </div>
+        <div class="col-lg-4 mt-5">
+          <div class="p_2">
+            <h5 data-translate="innovation">Innovation</h5>
+            <hr>
+            <img src="./images/lightbulb-regular-full (1).svg" alt="img">
+            <p data-translate="innovationText">Using the latest technologies and methods to develop innovative and effective solutions.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- section-3 team -->
+
+  <section class="section-3">
+    <h2 class="text-center">Meet Our Team</h2>
+    <p class="text-center">Our team is composed of experienced professionals dedicated to helping you succeed.</p>
+    <!-- Section1  slide show-->
+    <section class="contain">
+      <div class="slider">
+        <span style="--i:1" class="span"><img src="./images/logo.png" alt="" class="image ani1"></span>
+        <span style="--i:2" class="span"><img src="./images/logo.png" alt="" class="image ani2"></span>
+        <span style="--i:3" class="span"><img src="./images/logo.png" alt="" class="image ani3">
+        </span>
+        <span style="--i:4" class="span"><img src="./images/logo.png" alt="" class="image ani3">
+        </span>
+        <span style="--i:5" class="span"><img src="./images/logo.png" alt="" class="image ani3">
+        </span>
+      </div>
+    </section>
+  </section>
+
+  <!-- footer -->
+  <footer>
+    <div class="row">
+      <div class="col-lg-4 col-md-6 d-grid justify-content-lg-start justify-content-center align-items-center">
+        <h3 data-translate="resourcesTitle">Important Resources:</h3>
+        <div class="d-grid resources">
+          <a href="./index.html" data-translate="home">Home</a>
+          <a href="./about.html" data-translate="about">About Spark</a>
+          <a href="./sendproject.html" data-translate="send">Send Projects</a>
+          <a href="./contact.html" data-translate="contact">Contact</a>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6 d-grid justify-content-center mt-3">
+        <h3 data-translate="servicesTitle">Our Services:</h3>
+        <div class="services-footer">
+          <span>Project Development</span>
+          <span>|</span>
+          <span>Technical Consulting</span>
+          <br />
+          <span>Feasibility Studies</span>
+          <span>|</span>
+          <span>Project Management</span>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-12 d-grid justify-content-center mt-3 mb-2">
+        <h3 data-translate="contactTitle">Contact Us:</h3>
+        <div class="d-flex align-items-end mx-3">
+          <span data-translate="emailSupport">Email Support</span>
+          <span class="mx-1">|</span>
+          <a href="mailto:sparkteam360@gmail.com" class="text-decoration-none">sparkteam360@gmail.com</a>
+        </div>
+        <div class="d-flex align-items-end mx-3 mt-3">
+          <span data-translate="phoneSupport">Phone Support</span>
+          <span class="mx-1">|</span>
+          <span>+20 01282046239</span>
+        </div>
+        <div class="d-flex align-items-end mx-3">
+          <span data-translate="discord">Discord Community</span>
+          <span class="mx-1">|</span>
+          <a href="https://discord.gg/e7EZtnt4MX" class="text-decoration-none">Join</a>
+        </div>
+      </div>
+    </div>
+
+    <p class="text-center mt-5" data-translate="footer">
+      Copy Right © 2025 by Spark. ALL rights reserved
+    </p>
+  </footer>
+  <script src="./script/bootstrap.bundle.min.js"></script>
+  <script src="./script/about.js"></script>
+</body>
+
+</html>

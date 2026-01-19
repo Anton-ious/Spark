@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Spark</title>
+        <link rel="icon" href="./images/logo.png">
+        <link rel="stylesheet" href="./style/bootstrap.min.css">
+        <link rel="stylesheet" href="./style/home.css">
+        <link rel="stylesheet" href="./style/about.css">
+        <link rel="stylesheet" href="./style/contact.css">
+    </head>
+    <body>
+        <!-- navbar -->
+        <nav class="navbar navbar-expand-lg">
+          <div class="container-fluid justify-content-center">
+            <a class="navbar-brand" href="./index.html">
+              <div class="d-flex justify-content-lg-start justify-content-center align-items-center" id="navbar-brand">
+                <img src="./images/logo.png" alt="logo" class="img-fluid">
+                <h3>Spark</h3>
+              </div>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup">
+              <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+              <div class="navbar-nav ms-auto align-items-center">
+                <a class="nav-link " href="./index.html" id="navHome">Home</a>
+                <a class="nav-link" href="./about.html" id="navAbout">About spark</a>
+                <a class="nav-link" href="./sendproject.html" id="navSend">Send projects</a>
+                <a class="nav-link active" href="./contact.html" id="navContact">Contact</a>
+              
+                <div class="dropdown ms-3">
+                  <button class="btn btn-outline-secondary dropdown-toggle" id="langSwitcher" data-bs-toggle="dropdown">
+                    🌐 English
+                  </button>
+                  <ul class="dropdown-menu dropdown-menu-end">
+                    <li><a class="dropdown-item lang-option" data-lang="en">English</a></li>
+                    <li><a class="dropdown-item lang-option" data-lang="ar">العربية</a></li>
+                  </ul>
+                </div>
+              
+                <div class="ms-3">
+                  <button id="dashboard_btn" onclick="window.open('dashboard.html','_blank')">Projects</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </nav>
+
+        <!-- main -->
+            <main>
+                <div class="hero container-fluid">
+                  <div class="row">
+
+                    <div class="col-*">
+                      <h1>Contact <span>US</span></h1>
+                      <p>We are here to help. Feel free to contact us for any questions or support</p>
+                      <div class="d-lg-flex d-grid justify-content-center">
+                      </div>
+                    </div>
+                    
+                  </div>
+                </div>
+            </main>
+
+        <!-- section-2 -->
+            <section class="work">
+                <div class="row">
+                  <div class="col-lg-4">
+                    <div class="contain">
+                      <div class="d-flex justify-content-between align-items-center">
+                        <p>Working hours</p>
+                        <img src="./images/logo.png" alt="logo">
+                      </div>
+                      <p class="text-center mt-3">From Sunday - Thursday</p>
+                      <span class="mx-2">10:00 AM - 7:00 pm</span>
+                    </div>
+                  </div>
+                  <div class="col-lg-4">
+                    <div class="contain">
+                      <div class="d-flex justify-content-between align-items-center">
+                        <p>Phone number</p>
+                        <img src="./images/logo.png" alt="logo">
+                      </div>
+                      <p class="text-center mt-3">+20 01282046239</p>
+                      <span class="mx-2">Contact us directly</span>
+                    </div>
+                  </div>
+                  <div class="col-lg-4">
+                    <div class="contain">
+                      <div class="d-flex justify-content-between align-items-center">
+                        <p>Email</p>
+                        <img src="./images/logo.png" alt="logo">
+                      </div>
+                      <p class="text-center mt-3">sparkteam360@gmail.com</p>
+                      <span class="mx-2">Contact us anytime</span>
+                    </div>
+                  </div>
+                </div>
+            </section>
+
+        <!-- section-3 -->
+            <section class="contact">
+              <div class="row">
+
+                <div class="col-lg-6">
+
+                  <div class="question">
+                    <h3 class="fw-bold">Popular question</h3>
+                    <hr>
+
+                    <div class="popular">
+                      <div class="q q-1">
+                        <h4>How long does it take to evaluate a project?</h4>
+                        <p>We review and evaluate projects within 24-72 hours of submission.</p>
+                      </div>
+
+                      <div class="q q-2">
+                        <h4>Is the first consultation free?</h4>
+                        <p>Yes, we offer a free initial consultation for all projects to better understand your needs.</p>
+                      </div>
+
+                      <div class="q q-3">
+                        <h4>What type of projects that spark support?</h4>
+                        <p>We support all types of creative and technical projects, from apps to physical products</p>
+                      </div>
+
+                      <div class="q q-4">
+                        <h4>How can i track the progress of my project?</h4>
+                        <p>We will provide you with regular reports and a platform to track your project progress in real time.</p>
+                      </div>
+                    </div>
+                  </div>
+
+                </div>
+
+                <div class="col-lg-6 d-grid align-items-center">
+                  <form action="https://formspree.io/f/xqadqlpp" method="post">
+                    <h3>Send us your message</h3>
+                    <hr>
+                    <div class="c-1">
+                      <label for="name">Your name <sub class="fs-5">*</sub></label>
+                      <input type="text" id="name" class="form-control" placeholder="Enter name" name="user name-contact:" required>
+                    </div>
+                    <div class="c-2">
+                      <label for="email">Your email <sub class="fs-5">*</sub></label>
+                      <input type="email" id="email" class="form-control" placeholder="Example@gmail.com" name="user email-contact:" required>
+                    </div>
+                    <div class="c-3">
+                      <label for="topic">The topic <sub class="fs-5">*</sub></label>
+                      <input type="text" id="topic" class="form-control" placeholder="Enter message subject" name="topic-contact:" required>
+                    </div>
+                    <div class="c-4">
+                      <label for="message">Message <sub class="fs-5">*</sub></label>
+                      <textarea name="message" cols="30" rows="4" id="message" class="form-control" placeholder="Enter your message here....." name="message-contact:" required></textarea>
+                    </div>
+                    <button type="submit">Submit</button>
+                    <br>
+                    <span>
+                      <code>note:</code><sub class="fs-5">*</sub> refers to Required fields
+                    </span>
+
+                  </form>
+                </div>
+
+              </div>
+            </section>
+
+        <!-- footer -->
+            <footer>
+
+              <div class="row">
+                <div class="col-lg-4 col-md-6 d-grid justify-content-lg-start justify-content-center align-items-center">
+                  <h3>Important resources :</h3>
+                  <div class="d-grid resources">
+                    <a href="./index.html">Home</a>
+                    <a href="./about.html">About spark</a>
+                    <a href="./sendproject.html">Send projects</a>
+                    <a href="./contact.html">Contact</a>
+                  </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6 d-grid justify-content-center mt-3">
+                  <h3>Our services :</h3>
+                  <div class="services-footer">
+                    <span>Project development</span>
+                    <span>|</span>
+                    <span>Technical consulting</span>
+                    <br>
+                    <span>Feasibility studies</span>
+                    <span>|</span>
+                    <span>Project management</span>
+                  </div>
+                </div>
+
+                <div class="col-lg-4 col-12 d-grid justify-content-center mt-3 mb-2">
+                  <h3>Contact us :</h3>
+                  <div class="d-flex  align-items-end mx-3">
+                    <span>Email-support</span>
+                    <span class="mx-1">|</span>
+                    <a href="mailto:sparkteam360@gmail.com" class="text-decoration-none">sparkteam360@gmail.com</a>
+                  </div>
+                  <div class="d-flex  align-items-end mx-3 mt-3">
+                    <span>Phone-support</span>
+                    <span class="mx-1">|</span>
+                    <span>+20 01282046239</span>
+                  </div>
+                  <div class="d-flex align-items-end mx-3">
+                    <span>Discord community</span>
+                    <span class="mx-1">|</span>
+                    <a href="https://discord.gg/e7EZtnt4MX" class="text-decoration-none">Join</a>
+                  </div>
+                </div>
+              </div>
+
+              <p class="text-center mt-5">Copy Right © 2025 by Spark. ALL rights reserved</p>
+
+            </footer>
+
+
+        <script src="./script/bootstrap.bundle.min.js"></script>
+        <script src="./script/home.js"></script>
+    </body>
+</html>
